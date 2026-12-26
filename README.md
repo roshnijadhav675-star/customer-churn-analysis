@@ -1,4 +1,4 @@
-# Customer Churn Analysis
+# Customer Churn Analysis by using dataset
 
 ## Objective
 Find out why customers are leaving and which active customers to target first with retention offers.
