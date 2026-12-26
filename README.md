@@ -1,51 +1,31 @@
-# Customer Churn Analysis by using dataset
+# Customer Churn Analysis
 
 ## Objective
 Find out why customers are leaving and which active customers to target first with retention offers.
 
 ## Dataset
-[Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) from Kaggle. Each row is one customer.
+[Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). Each row is one customer.
 
 ## Tools
 MySQL and MySQL Workbench
 
-## Questions
-1. What is the overall churn rate?
-2. How does churn differ by contract type, payment method, internet service and tenure?
-3. Which active customers are most likely to leave?
-4. How much monthly revenue is lost or at risk?
-
 ## Data Quality
-- Total rows: _add_
-- Blank values: _add_
-- Duplicate customer IDs: _add_
+- Total rows: 7,043
+- Blank values: 11, all in `TotalCharges`
+- Duplicate customer IDs: 0
 
 ## Results
-| Measure | Value |
-|---|---|
-| Overall churn rate | _add_ |
-| Contract type with highest churn | _add_ |
-| Payment method with highest churn | _add_ |
-| Internet service with highest churn | _add_ |
-| Tenure group with highest churn | _add_ |
-| Monthly charges lost to churn | _add_ |
-| Monthly charges at risk | _add_ |
+Overall churn rate: **26.5%** (1,869 of 7,043 customers)
 
-## Key Findings
-1. _add_
-2. _add_
-3. _add_
-
-## Recommendations
-1. _add_
-2. _add_
-
-## Assumptions
-- _add_
-
-## Files
-- `churn_analysis.sql`: all queries
-
-## Author
-Roshni Balasaheb Jadhav, B.Tech (AI)
-[github.com/roshnijadhav675-star](https://github.com/roshnijadhav675-star)
+| Group | Customers | Churn rate |
+|---|---|---|
+| Month-to-month contract | 3,875 | 42.7% |
+| One-year contract | 1,473 | 11.3% |
+| Two-year contract | 1,695 | 2.8% |
+| Electronic check | 2,365 | 45.3% |
+| Mailed check | 1,612 | 19.1% |
+| Bank transfer (automatic) | 1,544 | 16.7% |
+| Credit card (automatic) | 1,522 | 15.2% |
+| Fiber optic | 3,096 | 41.9% |
+| DSL | 2,421 | 19.0% |
+|
