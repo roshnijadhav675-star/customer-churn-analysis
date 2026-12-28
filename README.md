@@ -42,8 +42,8 @@ Overall churn rate: **26.5%** (1,869 of 7,043 customers)
 ## Target List
 Active customers who are month-to-month, use fiber optic and have been with the company for 12 months or less.
 
-- Customers to target: 273.
-- Churn rate of the whole segment (stayed and left): 70.2%.
+- Customers to target: 273
+- Churn rate of the whole segment (stayed and left): 70.2%
 
 ## Revenue Impact
 - Monthly charges lost to churn: 139,130.85 (30.5% of 456,116.60)
